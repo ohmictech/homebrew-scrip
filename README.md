@@ -21,6 +21,6 @@ Uninstall with `brew uninstall scrip-miner`.
 
 - Source: https://github.com/ohmictech/scrip
 - Site: https://scrip.credit
-- Contract: `0x50F15a52d251Dfa33862eEe0b5BbB80f5283e9E9`
+- Contract: `0x3DD0bD1c597916b7D89A172a0ba9ff82bC1aFFe2`
 
 `wallet.json` holds a private key in plaintext. Keep the balance low.

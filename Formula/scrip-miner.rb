@@ -1,24 +1,24 @@
 class ScripMiner < Formula
-  desc "CPU miner for the Scrip proof-of-work token"
+  desc "Miner for the Scrip proof-of-work token"
   homepage "https://scrip.credit"
-  version "0.0.2"
+  version "0.0.3"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/ohmictech/scrip/releases/download/v0.0.2/scrip-miner-macos-arm64.tar.gz"
-      sha256 "ec6e1ec797867545a4973b689feda5effec17d067ec65c53d66546ba401c98be"
+      url "https://github.com/ohmictech/scrip/releases/download/v0.0.3/scrip-miner-macos-arm64.tar.gz"
+      sha256 "1eec8bb0d3ca6d7e06edc55d1543a10c488a95c986f66048b3558b2f564c99c3"
     end
 
     on_intel do
-      url "https://github.com/ohmictech/scrip/releases/download/v0.0.2/scrip-miner-macos-x86_64.tar.gz"
-      sha256 "b4b2e5ffa543be420ea4dbeac5876cc57e961c83739a60f42b92536266863147"
+      url "https://github.com/ohmictech/scrip/releases/download/v0.0.3/scrip-miner-macos-x86_64.tar.gz"
+      sha256 "ac7c69e75901419edc5de8ab4f4f61e6d74d8ab004f0a3d6cdea6031604b9bf0"
     end
   end
 
   on_linux do
-    url "https://github.com/ohmictech/scrip/releases/download/v0.0.2/scrip-miner-linux-x86_64.tar.gz"
-    sha256 "5ce85aba5f4486e80c04a8e5b03f6619c061fadfb73fdb2d6f00dc62cbf50668"
+    url "https://github.com/ohmictech/scrip/releases/download/v0.0.3/scrip-miner-linux-x86_64.tar.gz"
+    sha256 "795c007f5ab90b64d2e7779b9687a8d5f181cbdb32b306a928585979d7c6d00f"
   end
 
   def install
